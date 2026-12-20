@@ -35,3 +35,6 @@
    ```bash
    flutter run
    ```
+
+## Capturas de pantalla
+![fichas](https://github.com/user-attachments/assets/a5e17137-cc82-4ec0-88fd-15d6c680da4a) &ensp; ![detalles](https://github.com/user-attachments/assets/c00ea363-f934-4701-89e5-4266acc7865b)
